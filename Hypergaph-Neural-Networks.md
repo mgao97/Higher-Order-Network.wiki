@@ -25,4 +25,10 @@
 
 [DyHCN] Yin N, Feng F, Luo Z, et al. Dynamic hypergraph convolutional network[C]//2022 IEEE 38th International Conference on Data Engineering (ICDE). IEEE, 2022: 1621-1634. [DyHCN](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9835240)
 
+[HashNWalk] Lee G, Choe M, Shin K. Hashnwalk: Hash and random walk based anomaly detection in hyperedge streams[J]. arXiv preprint arXiv:2204.13822, 2022. [HashNWalk](https://arxiv.org/pdf/2204.13822.pdf)
 
+[Madis] Choe M, Yoo J, Lee G, et al. Midas: Representative sampling from real-world hypergraphs[C]//Proceedings of the ACM Web Conference 2022. 2022: 1080-1092. [Madis](https://dl.acm.org/doi/pdf/10.1145/3485447.3512157)
+
+[DHCN] Xia X, Yin H, Yu J, et al. Self-supervised hypergraph convolutional networks for session-based recommendation[C]//Proceedings of the AAAI conference on artificial intelligence. 2021, 35(5): 4503-4511. [DHCN](https://ojs.aaai.org/index.php/AAAI/article/view/16578)
+
+[RecQ] Yu J, Yin H, Li J, et al. Self-supervised multi-channel hypergraph convolutional network for social recommendation[C]//Proceedings of the web conference 2021. 2021: 413-424. [RecQ](https://dl.acm.org/doi/pdf/10.1145/3442381.3449844)
