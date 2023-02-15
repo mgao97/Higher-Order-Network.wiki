@@ -35,3 +35,5 @@
 [DHCN] Xia X, Yin H, Yu J, et al. Self-supervised hypergraph convolutional networks for session-based recommendation[C]//Proceedings of the AAAI conference on artificial intelligence. 2021, 35(5): 4503-4511. [DHCN](https://ojs.aaai.org/index.php/AAAI/article/view/16578)
 
 [RecQ] Yu J, Yin H, Li J, et al. Self-supervised multi-channel hypergraph convolutional network for social recommendation[C]//Proceedings of the web conference 2021. 2021: 413-424. [RecQ](https://dl.acm.org/doi/pdf/10.1145/3442381.3449844)
+
+[HyperGCL] Wei T, You Y, Chen T, et al. Augmentations in Hypergraph Contrastive Learning: Fabricated and Generative[C]//Advances in Neural Information Processing Systems. 2022. [HyperGCL](https://arxiv.org/pdf/2210.03801.pdf)
