@@ -40,3 +40,5 @@
 [RecQ] Yu J, Yin H, Li J, et al. Self-supervised multi-channel hypergraph convolutional network for social recommendation[C]//Proceedings of the web conference 2021. 2021: 413-424. [RecQ](https://dl.acm.org/doi/pdf/10.1145/3442381.3449844)
 
 [HyperGCL] Wei T, You Y, Chen T, et al. Augmentations in Hypergraph Contrastive Learning: Fabricated and Generative[C]//Advances in Neural Information Processing Systems. 2022. [HyperGCL](https://arxiv.org/pdf/2210.03801.pdf)
+
+[LE] Yang C, Wang R, Yao S, et al. Semi-supervised Hypergraph Node Classification on Hypergraph Line Expansion[C]//Proceedings of the 31st ACM International Conference on Information & Knowledge Management. 2022: 2352-2361. [LE](https://dl.acm.org/doi/pdf/10.1145/3511808.3557447)
