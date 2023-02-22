@@ -43,4 +43,6 @@
 
 [LE] Yang C, Wang R, Yao S, et al. Semi-supervised Hypergraph Node Classification on Hypergraph Line Expansion[C]//Proceedings of the 31st ACM International Conference on Information & Knowledge Management (**CIKM**). 2022: 2352-2361. [LE](https://dl.acm.org/doi/pdf/10.1145/3511808.3557447)
 
-[Hyper-SAGNN] Zhang R, Zou Y, Ma J. Hyper-SAGNN: a self-attention based graph neural network for hypergraphs[C]//International Conference on Learning Representations (**ICLR**). 2020. [Hyper-SAGNN](https://arxiv.org/pdf/1911.02613.pdf) [Code](https://github.com/ma-compbio/Hyper-SAGNN)
+[Hyper-SAGNN] Zhang R, Zou Y, Ma J. Hyper-SAGNN: a self-attention based graph neural network for hypergraphs[C]//International Conference on Learning Representations (**ICLR**). 2020. [Hyper-SAGNN](https://arxiv.org/pdf/1911.02613.pdf) [[Code]](https://github.com/ma-compbio/Hyper-SAGNN)
+
+[DHNE] Tu K, Cui P, Wang X, et al. Structural deep embedding for hyper-networks[C]//Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**). 2018, 32(1). [DHNE](https://arxiv.org/pdf/1711.10146.pdf) [[Code]](https://github.com/tadpole/DHNE)
